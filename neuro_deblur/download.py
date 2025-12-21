@@ -71,7 +71,7 @@ def get_model_path(model_name='best_model.pth'):
     # GitHub Release URL
     GITHUB_USER = "Parshva2605"
     GITHUB_REPO = "neuro-deblur"
-    VERSION = "v0.1.0"
+    VERSION = "v0.1.1"
     MODEL_URL = f"https://github.com/{GITHUB_USER}/{GITHUB_REPO}/releases/download/{VERSION}/{model_name}"
     
     # Check cache first

@@ -16,6 +16,6 @@ from .model import NAFNet
 from .utils import load_image, save_image, tensor_to_image
 from .download import get_model_path, get_cache_dir
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __author__ = "Parshva Shah"
 __all__ = ["DeblurModel", "NAFNet", "load_image", "save_image", "tensor_to_image", "get_model_path", "get_cache_dir"]
