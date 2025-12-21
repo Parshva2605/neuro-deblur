@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [
-    {name = "Psrashva Shah", email = "shahparshva2005@gmail.com"}
+    {name = "Parshva Shah", email = "shahparshva2005@gmail.com"}
 ]
 keywords = ["deblur", "image-processing", "video-processing", "nafnet", "deep-learning"]
 classifiers = [

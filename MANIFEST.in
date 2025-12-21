@@ -1,5 +1,5 @@
 include README.md
 include LICENSE
 include requirements.txt
-recursive-include neuro_deblur/weights *.pth
 recursive-include examples *.py
+# Model weights are downloaded automatically, not included in package

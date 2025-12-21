@@ -12,6 +12,7 @@ from .utils import (
     load_image, save_image, tensor_to_image,
     VideoReader, VideoWriter
 )
+from .download import get_model_path
 
 
 class DeblurModel:
@@ -53,8 +54,8 @@ class DeblurModel:
         
         # Load weights
         if checkpoint_path is None:
-            # Use bundled weights
-            checkpoint_path = Path(__file__).parent / "weights" / "best_model.pth"
+            # Auto-download from GitHub Releases
+            checkpoint_path = get_model_path('best_model.pth')
         
         checkpoint_path = Path(checkpoint_path)
         if not checkpoint_path.exists():

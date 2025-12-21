@@ -12,7 +12,7 @@ long_description = (this_directory / "README.md").read_text(encoding='utf-8')
 setup(
     name="neuro-deblur",
     version="0.1.0",
-    author="Psrashva Shah",
+    author="Parshva Shah",
     author_email="shahparshva2005@gmail.com",
     description="Professional image and video deblurring using NAFNet",
     long_description=long_description,
