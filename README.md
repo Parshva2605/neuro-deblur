@@ -24,20 +24,33 @@ A production-ready Python package for motion deblurring with CUDA acceleration s
 
 ## 📦 Installation
 
-### From PyPI (Recommended)
+### Step 1: Install Package
 
 ```bash
 pip install neuro-deblur
 ```
 
-**Note:** Model weights (~334 MB) will be downloaded automatically on first use.
+### Step 2: Download Model Weights
 
-### From Source
+```bash
+python -c "from neuro_deblur import DeblurModel; DeblurModel()"
+```
+
+This will download the model weights (~334 MB) from GitHub Release and cache them locally.
+
+**Cache Location:**
+- Windows: `C:\Users\YourName\AppData\Local\neuro_deblur\weights\`
+- Linux/Mac: `~/.cache/neuro_deblur/weights/`
+
+---
+
+### Alternative: From Source
 
 ```bash
 git clone https://github.com/Parshva2605/neuro-deblur.git
 cd neuro-deblur
 pip install -e .
+python -c "from neuro_deblur import DeblurModel; DeblurModel()"
 ```
 
 ### Requirements
@@ -45,28 +58,6 @@ pip install -e .
 - Python >= 3.9
 - PyTorch >= 2.0.0
 - CUDA (optional, for GPU acceleration)
-
-### First Use - Automatic Model Download
-
-On first use, the model weights will be downloaded automatically:
-
-```python
-from neuro_deblur import DeblurModel
-
-# First time - downloads model (~334 MB, one-time only)
-model = DeblurModel(device="cuda")
-# Downloading model weights from GitHub...
-# best_model.pth: 100% |████████| 334MB/334MB [30s]
-# ✓ Model downloaded successfully!
-
-# Later uses - instant (uses cached model)
-model = DeblurModel(device="cuda")
-# ✓ Using cached model
-```
-
-**Cache Location:**
-- Windows: `C:\Users\YourName\AppData\Local\neuro_deblur\weights\`
-- Linux/Mac: `~/.cache/neuro_deblur/weights/`
 
 ---
 
